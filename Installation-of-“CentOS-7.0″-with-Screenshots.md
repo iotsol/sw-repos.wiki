@@ -1,0 +1,1 @@
+http://www.tecmint.com/centos-7-installation/
