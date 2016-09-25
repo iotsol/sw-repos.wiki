@@ -23,8 +23,13 @@ Note: the jdk 1.8 will be installed into **/usr/java/jdk1.8.0_102** folder
 
 ## Step 6: create JAVA_HOME for all users
 
-    # su
-    # echo "export JAVA_HOME=/usr/java/default/" > /etc/profile.d/java_home.sh
+    # sudo vi /etc/profile.d/java_home.sh
+    
+    JAVA_HOME=/usr/java/default/
+
+Note: Using command below to enable JAVA_HOME configuration
+
+    # source /etc/profile.d/java_home.sh
 
 ## Step 7: test
 
