@@ -24,3 +24,22 @@ You need to install the following tools on CentOS7
     # cd /opt/sw/caching
     # sudo unzip hazelcast-3.7.1.zip
     # sudo mv hazelcast-3.7.1/ /opt/
+
+Note: all Management, Node01-03 have the same structure - /opt/hazelcast-3.7.1
+
+## Step 4: Master - Start & Stop Management (192.168.59.104)
+- Update permission for all scripts
+    # cd /opt/hazelcast-3.7.1/mancenter/
+    # sudo chmod 775 *.sh
+
+- Start Management Console
+    # sudo ./startManCenter.sh
+
+Note: Management console only supports 02 members (Node) in group 
+
+## Step 4: Node 01 - Configuration, Start & Stop Node01 (192.168.59.103)
+
+## Step 5: Node 02 - Configuration, Start & Stop Node01 (192.168.59.105)
+
+## Step 6: Node 03 - Configuration, Start & Stop Node01 (192.168.59.106)
+
