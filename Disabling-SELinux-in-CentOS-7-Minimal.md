@@ -22,3 +22,5 @@ The file will look something like the code below. You will notice that the highl
 After you change the configuration file, you will need to reboot your server for the changes to take effect. Reboot the server by issuing the command: **reboot**
 
 After you have rebooted and logged back in you can check the status of SELinux. It should be disabled at this point. To check the status issue the command: **sestatus**
+
+Reference: https://lecturesnippets.com/lesson/disabling-selinux-in-centos-7-minimal/
