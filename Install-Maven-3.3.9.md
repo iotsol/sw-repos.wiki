@@ -25,3 +25,13 @@ Note: Using command below to enable M2_HOME configuration
 
     # source /etc/profile.d/maven_home.sh
    
+## Test
+
+    # mvn --version
+    
+    Apache Maven 3.3.9 (bb52d8502b132ec0a5a3f4c09453c07478323dc5; 2015-11-10T11:41:47-05:00)
+    Maven home: /opt/apache-maven-3.3.9
+    Java version: 1.8.0_102, vendor: Oracle Corporation
+    Java home: /usr/java/jdk1.8.0_102/jre
+    Default locale: en_US, platform encoding: UTF-8
+    OS name: "linux", version: "3.10.0-327.36.1.el7.x86_64", arch: "amd64", family: "unix"
