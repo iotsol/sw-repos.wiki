@@ -1,3 +1,8 @@
+## Pre-Required
+You need to install the following tools on CentOS7
+
+    # sudo yum install wget zip unzip
+
 ## Step 1: Download Jdk 1.8
 - URL: https://github.com/iotsol/sw-repos/tree/master/platform/jdk
 - Save all files to **/opt/sw/platform/jdk** folder
@@ -26,3 +31,11 @@ Note: the jdk 1.8 will be installed into **/usr/java/jdk1.8.0_102** folder
     # logout and re-login
     # java -version
     # echo $JAVA_HOME
+
+## Step 8: Install JCE 
+
+    # cd /opt/sw/platform/jdk/
+    # sudo wget --no-cookies --no-check-certificate --header "Cookie: gpw_e24=http%3A%2F%2Fwww.oracle.com%2F; oraclelicense=accept-securebackup-cookie" "http://download.oracle.com/otn-pub/java/jce/8/jce_policy-8.zip"
+    # sudo unzip jce_policy-8.zip
+    # cd UnlimitedJCEPolicyJDK8/
+    # sudo cp *.jar  $JAVA_HOME/jre/lib/security
