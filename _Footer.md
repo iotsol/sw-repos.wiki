@@ -1,0 +1,1 @@
+https://lecturesnippets.com/lesson/disabling-selinux-in-centos-7-minimal/
