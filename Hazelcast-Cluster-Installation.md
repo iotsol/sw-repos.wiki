@@ -1,0 +1,26 @@
+## Pre-Required
+    - The Hazelcast cluster will have 03 nodes
+    - Node01 - IP: 192.168.59.103
+    - Node02 - IP: 192.168.59.105
+    - Node03 - IP: 192.168.159.106
+    - Managemnt - IP: 192.168.59.104
+
+You need to install the following tools on CentOS7
+    # sudo yum install unzip
+
+## Step 1: Download Hazelcast 3.7.1
+    - URL: https://github.com/iotsol/sw-repos/tree/master/caching
+    - Save all files to **/opt/sw/caching** folder
+    - Note: the hazelcast-3.7.1.zip file was split into multiple file jhazelcast-3.7.1.zip[aa-ae]
+
+## Step 2: Build hazelcast-3.7.1.zip by executing
+
+    # cd /opt/sw/caching
+    # sudo chmod 775 join-hazelcast.sh
+    # sudo ./join-hazelcast.sh
+
+## Step 3: Install hazelcast-3.7.1
+
+    # cd /opt/sw/caching
+    # sudo unzip hazelcast-3.7.1.zip
+    # sudo mv hazelcast-3.7.1/ /opt/
