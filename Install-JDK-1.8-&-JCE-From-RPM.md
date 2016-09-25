@@ -1,0 +1,27 @@
+# Step 1: Download Jdk 1.8 from https://github.com/iotsol/sw-repos/tree/master/platform/jdk
+- Save all files to **/opt/sw/platform/jdk** folder
+- Note: the jdk-8u102-linux-x64.rpm file was split into multiple file jdk-8u102-linux-x64.rpm[aa-ai]
+
+# Step 2: build jdk-8u102-linux-x64.rpm by executing
+
+    # cd /opt/sw/platform/jdk/
+    # sudo chmod 775 join-jdk-8u102.sh
+    # sudo ./join-jdk-8u102.sh
+
+# Step 3: install Jdk 1.8
+
+    # cd /opt/sw/platform/jdk/
+    # sudo rpm -ivh jdk-8u102-linux-x64.rpm
+
+Note: the jdk 1.8 will be installed into **/usr/java/jdk1.8.0_102** folder
+
+# Step 6: create JAVA_HOME for all users
+
+    # su
+    # echo "export JAVA_HOME=/usr/java/default/" > /etc/profile.d/java_home.sh
+
+# Step 7: test
+
+    # logout and re-login
+    # java -version
+    # echo $JAVA_HOME
