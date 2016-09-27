@@ -40,7 +40,6 @@ Note: Using command below to enable JAVA_HOME configuration
 ## Step 8: Install JCE 
 
     # cd /opt/sw/platform/jdk/
-    # sudo wget --no-cookies --no-check-certificate --header "Cookie: gpw_e24=http%3A%2F%2Fwww.oracle.com%2F; oraclelicense=accept-securebackup-cookie" "http://download.oracle.com/otn-pub/java/jce/8/jce_policy-8.zip"
     # sudo unzip jce_policy-8.zip
     # cd UnlimitedJCEPolicyJDK8/
     # sudo cp *.jar  $JAVA_HOME/jre/lib/security
